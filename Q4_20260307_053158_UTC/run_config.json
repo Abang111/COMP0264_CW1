@@ -1,0 +1,21 @@
+{
+  "base_model_path": "/workspace/tbx/Meta-Llama-3.1-8B-Instruct/",
+  "train_csv": "yoda_dataset/yoda_train.csv",
+  "val_csv": "yoda_dataset/yoda_val.csv",
+  "test_csv": "yoda_dataset/yoda_test.csv",
+  "seed": 42,
+  "lora": {
+    "r": 16,
+    "alpha": 32,
+    "dropout": 0.05
+  },
+  "training": {
+    "num_epochs": 3,
+    "per_device_train_batch": 4,
+    "gradient_accum_steps": 4,
+    "effective_batch_size": 16,
+    "learning_rate": 0.0002,
+    "warmup_steps": 50,
+    "max_seq_length": 512
+  }
+}
