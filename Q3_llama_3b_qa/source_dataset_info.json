@@ -1,0 +1,39 @@
+{
+  "dataset_name": "commonsense_qa",
+  "loaded_from": "local_parquet_offline",
+  "train_parquet": "/workspace/tbx/commonsense_qa/data/train-00000-of-00001.parquet",
+  "validation_parquet": "/workspace/tbx/commonsense_qa/data/validation-00000-of-00001.parquet",
+  "num_rows": {
+    "train_full": 9741,
+    "validation_full": 1221
+  },
+  "columns": {
+    "train": [
+      "id",
+      "question",
+      "question_concept",
+      "choices",
+      "answerKey"
+    ],
+    "validation": [
+      "id",
+      "question",
+      "question_concept",
+      "choices",
+      "answerKey"
+    ]
+  },
+  "effective_generation_splits": {
+    "train_source": "official_train_random_subset",
+    "val_source": "official_validation_random_subset",
+    "test_source": "official_validation_random_subset_remaining",
+    "official_test_source": "not_used_no_answerKey"
+  },
+  "expected_commonsenseqa_fields": [
+    "id",
+    "question",
+    "question_concept",
+    "choices",
+    "answerKey"
+  ]
+}

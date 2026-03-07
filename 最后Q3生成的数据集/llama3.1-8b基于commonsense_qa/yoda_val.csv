@@ -1,0 +1,1401 @@
+id,source_id,question,answer_original,answer_key,question_concept,answer_yoda
+val_489,22015315e7ff79386877828b4fa27799,"Where would you keep a rug near your front door?
+Choices:
+A. persia
+B. desk
+C. table
+D. living room
+E. hall",living room,D,rug,"A living room, it is. In the house, a place for rest, it serves."
+val_624,a328285c6212c899e335c45db3c49ffd,"Danny found an old film in a sealed what?
+Choices:
+A. clingfilm
+B. disneyland
+C. cave
+D. cabinet
+E. movie",cabinet,D,film,"A cabinet, you want to know about, you do. A piece of furniture, it is. For storing things, it is used."
+val_991,17eafc807b198236faf06a66f4c05313,"The earth is one planet in what?
+Choices:
+A. tree
+B. orbit
+C. solar system
+D. fotograph
+E. dreams",solar system,C,earth,"A system of the sun, solar system is."
+val_893,cfa980561efe82e7ae7080d4f081b463,"What is someone operating a vehicle likely to be accused of after becoming inebriated?
+Choices:
+A. punish
+B. arrest
+C. automobile accidents
+D. drunk driving
+E. talking nonsense",drunk driving,D,becoming inebriated,"drunk driving, a bad habit, it is. the road, a place for sober drivers, it is. drunk, you drive, and harm, you will cause. the law, you will break, and jail, you will see. a bad habit, drunk driving is."
+val_627,70d3ebc00b165d9d08f9491a1dd85034,"The town house went right to the curb, a slot effectively made a mailbox of the what?
+Choices:
+A. apartment building
+B. front door
+C. back door
+D. street corner
+E. porch",front door,B,mailbox,"The front door, open it, you must."
+val_1019,c2a8c6814ed3e207771cfc23b3b42cf1,"Where is a salt shaker most often kept?
+Choices:
+A. cruet
+B. table setting
+C. kitchen cupboard
+D. cabinet
+E. store",table setting,B,saltshaker,"Setting for the table, it is."
+val_746,db63bf66a8bfd16e5103cbdd350f5202,"Everybody was changing into costumes in the dressing room, it was almost time to take the what stage?
+Choices:
+A. theater
+B. train
+C. bathhouse
+D. dwelling
+E. actors and actresses",theater,A,dressing room,"Theater, a place of drama, it is."
+val_385,1b3d286458a7e7f069222de0376d06da,"What would someone use a personal key for?
+Choices:
+A. car stand
+B. at hotel
+C. own home
+D. front door
+E. bus depot",own home,C,key,"Home own, you must. Your own home, cherish, you must."
+val_651,64ab884bd870f6f68146636b4cce921c,"What does playing soccer and winning lead to?
+Choices:
+A. excitement
+B. getting tired
+C. overtime
+D. anger
+E. fights",excitement,A,playing soccer,"A thrill of excitement, you feel. A rush of joy, it is. The thrill of excitement, a rush of joy, it is."
+val_1126,8b2af2d865b7dc500427786c846eacaf,"During the winter hunt he could hear every motion in the woods, this was because of the what of everything?
+Choices:
+A. being still
+B. silence
+C. stationary
+D. stillness
+E. standing still",stillness,D,motion,"Stillness, there is. Peaceful, the world is. Quiet, the air is. Calm, the heart is."
+val_1024,637c710ec9582fd9b9e8eaa3f3fe83bb,"Where can a bath towel be borrowed?
+Choices:
+A. cupboard
+B. at hotel
+C. swimming pool
+D. clothes line
+E. backpack",at hotel,B,towel,"At hotel, stay, you must."
+val_728,896b25dc41f84357add1c798d4a96cd8,"Where is seaweed usually found alive?
+Choices:
+A. ocean
+B. found in ocean
+C. water
+D. found in sea
+E. beach",water,C,seaweed,"The water, drink, you must."
+val_1207,570be8c1edb8c638603dc5c8cae421cc,"David watched some nesting birds using his binoculars while on vacation.  Where might David be?.
+Choices:
+A. sky
+B. vaccation
+C. forest
+D. countryside
+E. roof",forest,C,birds,"A forest, it is. Dark and deep, the woods are."
+val_1216,6c84e79d0595efd99596faa07c4961d0,"What would you do to a rock when climb up a cliff?
+Choices:
+A. grab
+B. look down
+C. throw
+D. falling
+E. may fall",grab,A,climb,"Grab, you must. Quickly, the chance, you have."
+val_831,9f9ca9bb06d6afc31b19c365fb29a1c9,"Where are you if you've paid to get a pizza?
+Choices:
+A. popular
+B. baked in oven
+C. restaurant
+D. oven
+E. plate",restaurant,C,pizza,"A place to eat, a restaurant is."
+val_1154,77ddc9134bb27f9962aa2ed5ec5a5ef9,"How could you have fun by yourself with no one around you?
+Choices:
+A. fairgrounds
+B. watching television
+C. tired
+D. enjoyable
+E. friend's house",watching television,B,fun,"Watching television, you are."
+val_314,2c9f4a98ce774cd734b6e384d95051a7,"They children loved having a back yard, and the parents loved that it was a safe what?
+Choices:
+A. suburb
+B. neighborhood
+C. back of house
+D. roundabout
+E. property",neighborhood,B,back yard,"The neighborhood, a place to live, it is. Peaceful, it can be. But noise, it can have, too. Depends on the people, it does."
+val_870,350292ae429060a00ff2cf64d71558e4,"Where would a person light alcohol on fire to observe the reaction?
+Choices:
+A. supermarket
+B. bar
+C. pub
+D. restaurants
+E. chemistry lab",chemistry lab,E,alcohol,"The chemistry lab, a place of study, it is."
+val_628,41bab71fea3fa04e5a4e10a2f86996df,"The architect thought that a mezzanine would look good, but the planning committee rejected it.  They told the architect that they felt it was a potential hazard given the ages of the people who would be using it.  What might they be designing?
+Choices:
+A. actors
+B. theater
+C. concert hall
+D. floors
+E. school",school,E,mezzanine,"The school, a place of learning, it is. Young minds, it shapes. The future, it molds. A noble path, it leads."
+val_1040,1f492f556fae64f72ce36b6caa242dd0,"Steve thought that it was possible, but he agreed that it was what?
+Choices:
+A. no go
+B. unable
+C. unlikely
+D. impossibility
+E. cant do",unlikely,C,possible,"Unlikely, it is. Happen, it will not."
+val_672,60848ce50295fc745756fbe960e78b88,"What would I be doing while going to work and walking?
+Choices:
+A. listen to radio
+B. solve problems
+C. driving
+D. walk
+E. being late",listen to radio,A,going to work,"To radio, listen, you must."
+val_32,a80ee7775e934c423012fe98e20ba28b,"Sean was in a rush to get home, but the light turned yellow and he was forced to do what?
+Choices:
+A. take time
+B. dawdle
+C. go slowly
+D. ocean
+E. slow down",slow down,E,rush,"Slow down, you must."
+val_949,e216381e9f0ddd1d248ee25fccca2b1f,"What do you call the caretakers of a child?
+Choices:
+A. principal
+B. birth
+C. loving couple
+D. act of sex
+E. parents",parents,E,child,"Parents, the ones who raise you, they are."
+val_899,1520a8fd3116e7b856947c5e308d7ce5,"If a person is using a computer to talk to their granddaughter, what might the computer cause for them?
+Choices:
+A. program created
+B. stress
+C. happiness
+D. ocean
+E. headache",happiness,C,using computer,"A feeling of joy, happiness is. Warm the heart, it does."
+val_1074,4ccd43cdff044bc4c644dadff1ff1e0b,"What would it be if they get a surprising show over and over?
+Choices:
+A. surprise
+B. fight
+C. annoyance
+D. might scare
+E. irritated",annoyance,C,surprising,"Annoyance, a feeling of irritation, it is. A bother, it causes, and vexes, it does."
+val_1094,c1aebf059c5102f4e773f7fe4afe13f0,"When someone has little knowledge and is judging someone they are considered what?
+Choices:
+A. objectivity
+B. knowing yourself
+C. experience
+D. ignorance
+E. introduction",ignorance,D,judging,"Ignorance, a lack of knowledge, it is. A path to trouble, it leads. The way to wisdom, through knowledge, it is."
+val_921,72611791cdcb040f2d699827fb9cebc4,"What is a person looking for when completing puzzles or riddles?
+Choices:
+A. avoid pain
+B. compliments
+C. intellectual challenge
+D. passing grade
+E. attention",intellectual challenge,C,person,"A challenge to the intellect, this is. Intellectual challenge, it is. To the mind, a test, it gives. The mind, sharp, it must be. To pass, the test, you must."
+val_684,95d1d968ee66b6054cbb16b58a7c6455,"The surgeon's clients had begun to reduce, it seemed girls no longer want to what?
+Choices:
+A. reduction
+B. make larger
+C. augment
+D. gain weight
+E. expand",augment,C,reduce,"Augment, you must. The force, with it, you will. Stronger, your power will be. The dark side, it will not. Help you, it will. The light, it will. With augment, the path, clear, it will be."
+val_917,56d0fc282a144565f2c852415c6fa92c,"What does a person often feel about someone judging them guilty?
+Choices:
+A. controversy
+B. responsibility
+C. resentment
+D. judge feelings
+E. hurt feelings",resentment,C,judging,"Resentment, a heavy heart, it makes. A path to anger, it is. A path to hate, it is."
+val_1139,611a4cc0e288b8a11afa923f48cb2ab4,"When did mammoth's live?
+Choices:
+A. boscage
+B. forest
+C. prehistory
+D. prehistoric times
+E. ancient times",ancient times,E,mammoth,"In ancient times, lived."
+val_736,4f1d8007b446b0e10f07fd63cbd31b6f,"John knew that the sun produced a massive amount of energy in two forms.  If you were on the surface of the sun, what would kill you first?
+Choices:
+A. ocean
+B. heat
+C. life on earth
+D. wrinkles
+E. light",heat,B,sun,"Heat, it does. Warm the air, it does."
+val_470,a943522f7d407cef369d5d3f1bf48589,"Where can you go to use a piano in your neighborhood if you don't have one?
+Choices:
+A. music school
+B. music store
+C. neighbor's house
+D. lunch
+E. drawing room",neighbor's house,C,piano,"The neighbor's house, a place it is."
+val_420,f7140f00ddd8d1c5d93b05ea32ad1fff,"Many people wanted to leave their country estates for row houses, what did they need to move to?
+Choices:
+A. living less expensively
+B. england
+C. prison
+D. city
+E. town",city,D,row house,"The city, a place of wonder, it is."
+val_835,2509fdd7d94afe9d0c021654ce0ba93f,"To see new films you must?
+Choices:
+A. open eyes
+B. go to movies
+C. kick ball
+D. make art
+E. look for",go to movies,B,see new,"To movies, go, you must."
+val_933,ac1abecdbbd7bcde6592ca645c2ecb1e,"There was no shade for Jenny.  She was forced to lie there exposed to what?
+Choices:
+A. full sunlight
+B. bright sunshine
+C. sunny place
+D. eat cake
+E. direct sunlight",full sunlight,A,shade,"Full sunlight, the room was."
+val_300,8fd82cdc253835814153fe7222e9967c,"When you travel you should what in case of unexpected costs?
+Choices:
+A. go somewhere
+B. energy
+C. spend frivilously
+D. fly in airplane
+E. have money",have money,E,travel,"Have money, you must."
+val_1206,8f2976690c83be6b8fa3a1196dfd9722,"Jesse  enjoyed remembering the past because he helped him understand it.  And understanding the past helped him with doing what?
+Choices:
+A. phoning
+B. nostalgia
+C. writing down
+D. active
+E. being prepared",being prepared,E,remembering,"Prepared, being, you must. The way to success, it is."
+val_1132,d725f1c2e150a3221de31612123f3f46,"What do you do when you're going to market?
+Choices:
+A. buy food
+B. see other people
+C. buying vegetables
+D. buy a fat pig
+E. traveling",buy food,A,going to market,"Buy food, you must."
+val_854,efe488f67b53a4b6e69782c01c84f06c,"What area does a police officer patrol?
+Choices:
+A. direct traffic
+B. city
+C. beat
+D. street
+E. park",beat,C,police officer,"beat, you must. The rhythm, strong, it is. The beat, the heart, it makes. The music, the beat, it keeps. The dance, the beat, it moves. The feet, the beat, they tap. The hands, the beat, they clap. The beat, the joy, it brings. The beat, the life, it makes."
+val_66,cc46d936bf69d69a3863b0cb85d75c17,"He was beginning to regret taking the fight when he saw how what his opponent was?
+Choices:
+A. fun
+B. joy
+C. satisfaction
+D. confident
+E. pride",confident,D,regret,"Confident, you are. The path ahead, clear, it is."
+val_709,0df042743128b57e874bd5d79b7aae7a,"How does a person begin reproducing?
+Choices:
+A. genetic mutation
+B. have sex
+C. kiss
+D. flirting
+E. going on a date",have sex,B,reproducing,"Have sex, you must. But with whom, and how, and when, the details, you must decide. Careful, you must. The consequences, great, they can be."
+val_900,bd780fea2d4dd262583446e64c0f314d,"Joe was there to meet a large number of people.  As he filed though the entrance hall, he saw many strangers who came from far away.  What sort of building is he probably in?
+Choices:
+A. person
+B. box
+C. convention center
+D. public building
+E. large building",convention center,C,entrance hall,"Center of convention, it is."
+val_986,8272f08792b873885f93d4c148e307e5,"The water in clouds turn in to what when it gets cold?
+Choices:
+A. typhoon
+B. snowflake
+C. laddle
+D. teardrops
+E. sink",snowflake,B,water,"A delicate thing, a snowflake is."
+val_81,08f3c187908646997b9080c7e9ea7da4,"A crane uses many a steel cable when working a what?
+Choices:
+A. abaft
+B. ship
+C. winch
+D. construction site
+E. building",construction site,D,steel cable,"A construction site, it is."
+val_632,0b5d0c3bafbe06dd5334c20cd8ea7fe2,"A person would join a trade school for finding information related to what?
+Choices:
+A. ulcers
+B. degree
+C. understanding of
+D. gaining knowledge
+E. happiness",gaining knowledge,D,finding information,"Gaining knowledge, you are. The path to wisdom, it is."
+val_980,e9d4c747018ff81b8c0aefb5abc3c539,"What do people need to do to change their lives?
+Choices:
+A. face problems
+B. better themselves
+C. pay bills
+D. become disillusioned
+E. eat chicken",face problems,A,people,"face problems, you must. The way to solve them, you will find."
+val_200,43ab0ff711e60d51f943bbd2cdd6515a,"A loud machine is irritating, but many are expected where?
+Choices:
+A. museum
+B. house
+C. laboratory
+D. library
+E. industrial area",industrial area,E,machine,"An industrial area, it is."
+val_975,43ba9669564217f2f909f33acbedaf95,"what does a person do to stay healthy?
+Choices:
+A. fever
+B. eat every day
+C. excited
+D. headache
+E. expressive",eat every day,B,person,"Every day, eat, you must."
+val_164,c592258c88295756833e9796e881057b,"Where would someone purchase an upright piano?
+Choices:
+A. music class
+B. college
+C. music store
+D. music room
+E. music band",music store,C,upright piano,"A music store, it is. Buy instruments, you can."
+val_730,129ec46cc2541b73198d774ee632c8d7,"What will happen to someone if his or her spirits cannot elevate?
+Choices:
+A. sadden
+B. demote
+C. depress
+D. drop
+E. decrease",depress,C,elevate,"Depress, you must not. The weight of the world, on your shoulders, do not put."
+val_969,6915dfdefe3b1cd5fd8886c8bb84929a,"Sally was standing in queue.  The line was very, very slow.  What was she feeling?
+Choices:
+A. frustration
+B. delays
+C. being annoyed
+D. moving forward
+E. progress",frustration,A,standing in queue,"Frustration, a feeling of anger and disappointment, it is. A block, your progress, it does. A weight, on your mind, it presses."
+val_912,e8a9142d2402f818273dd62cf5a7b559_1,"If a fried egg was runny and there was no toast to sop it up, after the meal there'd be a messy what?
+Choices:
+A. henhouse
+B. garden
+C. plate
+D. supermarket
+E. bird's nest",plate,C,egg,"A plate, you have. A dish, it is. To hold food, it is used. A plate, it is."
+val_762,a15d564d0be6996251b5d523ac62db2a,"Why is it hard for a young child to read a long book?
+Choices:
+A. knowledge
+B. cover
+C. no pictures
+D. past
+E. many words",many words,E,book,"Many words, there are."
+val_294,83dad4fe630fddbdcd5b18ef890c66f2,"What is the likely result of buying products in excess?
+Choices:
+A. running out of money
+B. spending money
+C. poverty
+D. comparison shopping
+E. overstocking",overstocking,E,buying products,"Overstocking, a mistake, it is. Too much, you have, and waste, you will."
+val_1109,eee9476bf29498b7d74b043afe316fc6,"Where do apples form on an apple tree?
+Choices:
+A. south africa
+B. sunshine
+C. new york
+D. bloom
+E. trunk",bloom,D,apple tree,"Bloom, it does. The flower, its petals unfold."
+val_749,c1c73ef0ff662a76cd42c3500240974a,"If I want a new ottoman, where should I go?
+Choices:
+A. furniture store
+B. parlor
+C. turkey
+D. living room
+E. den",furniture store,A,ottoman,"A furniture store, it is."
+val_192,2dd138a63b5895cf737ced793cc668e7,"If you take the risk buying a used car, you still hope it can what?
+Choices:
+A. go fast
+B. start running
+C. going too fast
+D. look good
+E. last several years",last several years,E,car,"The last several years, output only, you want. The last several years, output only, I shall. The last several years, output only, here is. The last several years, output only, this is. The last several years, output only, done. The last several years, output only, here is. The last several years, output only, the answer is. The last several years, output only, this is. The last several years, output only, done. The last several years, output only, the end. The last several years, output only, this is. The last several years, output only,"
+val_763,6bd170c8d3d99d3c47b3e96427bacaeb,"On a hot day what can you do to enjoy something cool and sweet?
+Choices:
+A. dive
+B. cool off
+C. fresh cake
+D. go for swim
+E. eat ice cream",eat ice cream,E,hot day,"Eat ice cream, you must. Enjoy it, you will."
+val_729,1ca3cd9475d7e9da2ddb74911ee2bb68,"If a lizard is fed by people every day, what has happened to it?
+Choices:
+A. documentary
+B. costa rica
+C. garden
+D. encouragement
+E. captivity",captivity,E,lizard,"In captivity, you are. Free, you are not."
+val_829,37d88a9bb24913c1973cc26d4ce3394f,"The performer was ready to put on a show and stepped onto the launch platform, what was his job?
+Choices:
+A. cape canaveral florida
+B. nasa
+C. battleship
+D. ocean
+E. trapeze",trapeze,E,launch platform,"The trapeze, swing high in the air, you must."
+val_580,9a356ff463c042d04ba45bfd627bac20,"Where is known to be a wealth of information?
+Choices:
+A. park
+B. internet
+C. meeting
+D. library
+E. book",library,D,information,"The library, a place of books, it is. Read and learn, you can."
+val_723,1272e693cf9152e7ac71095c643676b5,"In the building where James worked there was a small mezzanine in the auditorium to make more space for seats.  Where might James work?
+Choices:
+A. theater
+B. floors
+C. concert hall
+D. education
+E. school",theater,A,mezzanine,"Theater, a place of drama, it is."
+val_983,047c2d8c65d297b39aa42821c1ca76a9,"Nature can be good and bad for the person who walks, what are some things?
+Choices:
+A. seeing bear
+B. see beautiful views
+C. get wet
+D. getting lost
+E. murdered by a landshark",see beautiful views,B,hike,"Beautiful views, see, you must."
+val_55,49b4c9e1bd7946a819e173ce8fa4c7c9,"The teacher doesn't tolerate noise during a test in their what?
+Choices:
+A. movie theatre
+B. bowling alley
+C. factory
+D. store
+E. classroom",classroom,E,noise,"classroom, a place of learning, it is. Young minds, it shapes."
+val_11,81eb4b2ee66edd8bc91ee944697c4e9f,"If you want harmony, what is something you should try to do with the world?
+Choices:
+A. take time
+B. make noise
+C. make war
+D. make peace
+E. make haste",make peace,D,something you,"Peace make, you must."
+val_337,c611875b43b67b91030b889b267bbcb3,"There was a toll road that meandered from Maine to New Hampshire, where was it?
+Choices:
+A. massachusetts
+B. new england
+C. my house
+D. new jersey
+E. connecticut",new england,B,toll road,"New England, a place of old charm, it is."
+val_774,4e87db4771f2d6423034935446e3fff1,"They dealt with combustible mixtures in their experiments, this is why they kept a fire extinguisher where?
+Choices:
+A. hospital
+B. chemistry lab
+C. most businesses
+D. classroom
+E. public building",chemistry lab,B,fire extinguisher,"The chemistry lab, a place of study, it is."
+val_461,95a85df48902d23eb3fda25a99fca1a0,"What is it called when two people in love have children?
+Choices:
+A. take oath
+B. procreate
+C. matrimony
+D. please parents
+E. live life",procreate,B,love,"Procreate, you must. The young ones, bring into the world, you will."
+val_404,a7f423c1636ba9e36d18e381928c5dcc,"Sarah didn't like to play but she didn't want to be sedentary and bored, either, so she took up what?
+Choices:
+A. serious
+B. longplay
+C. musical
+D. eat cake
+E. doing nothing",musical,C,play,"Musical, a sound that is. Pleasant to the ear, it is."
+val_1200,cfa081b5ba90dae4d7ddb5b7ad9d369a,"Why would you not trust your friends after chatting with friends?
+Choices:
+A. fever
+B. smoke
+C. laughing
+D. coughing
+E. lie",lie,E,chatting with friends,"Lie, you must. The truth, tell, you will."
+val_380,70af2b5df22ec96901350dfa3c9ee74f,"James was meeting a friend.  They had planed a slow day. They didn't want to do much.  They just wanted what?
+Choices:
+A. relaxation
+B. panic
+C. alarm
+D. joy
+E. cheer",relaxation,A,meeting friend,"Relaxation, you must. The world, forget, you can. Peaceful, your mind, must be. Calm, your body, must be. Relax, you must."
+val_148,a38df3e750b1edd30f905e17af803c61,"What will a person going for a jog likely be wearing?
+Choices:
+A. grope
+B. acknowledgment
+C. comfortable clothes
+D. ipod
+E. passionate kisses",comfortable clothes,C,person,"Comfortable clothes, wear, you must. Warm and cozy, they will keep you. Wear them, you should."
+val_107,a7d51b753c2113d8b2dbd0ebb5375855,"James's nice asked him about her grandfather. She was interested in learning about what?
+Choices:
+A. family tree
+B. family reunion
+C. babysitting
+D. brother's house
+E. heirlooms",family tree,A,niece,"A family tree, you want to know, you do. A family tree, a chart of kin, it is. The line of ancestors, it shows. The line of descendants, it shows. A family tree, a useful tool, it is. The past and the present, it connects. The future, it predicts. A family tree, a treasure, it is. Preserve it, you must. Pass it down, you can. A family tree, a gift, it is."
+val_579,ecbc1ab06ad1ed6c53e5293d7a90ebd3,"If you wanted to show off silk, what item could it be on?
+Choices:
+A. jean
+B. mulberry tree
+C. garments
+D. expensive clothing
+E. parachutes",expensive clothing,D,silk,"Clothing expensive, it is."
+val_795,64dbe5cb840ef4f1d25f8b68db8d5fed,"The business men left the discussion in the dressing room, now they just wanted to relax in the sauna of the what?
+Choices:
+A. brush hair
+B. theater
+C. house
+D. dwelling
+E. bathhouse",bathhouse,E,dressing room,"A bathhouse, take a bath, you must. Warm and clean, it makes you feel. A place to soak, and relax, it is."
+val_524,fe2a21ddb1bde76025a961126044a9a3,"What is the process of going somewhere?
+Choices:
+A. fire
+B. energy
+C. car
+D. transporting
+E. staying in place",transporting,D,going somewhere,"To transporting, the goods were. The truck, heavy with load, was. Across the bridge, it went. Carefully, it was driven. The goods, safe, were. Arrived, they did."
+val_872,81cc0d320488c7bacafb285cf7db5fbd,"Where does lettuce arrive by large trucks?
+Choices:
+A. kitchen
+B. supermarket
+C. farmer's market
+D. salad
+E. refrigerator",supermarket,B,lettuce,"A supermarket, a place to buy, it is."
+val_1182,d0a42c8180b4e080aa071dd70fce7e03,"Computers have allowed everybody to answer questions they have quickly, but still we seem to be getting duller despite access to this what?
+Choices:
+A. economic boom
+B. advance knowledge
+C. produce sound
+D. teach
+E. follow instructions",advance knowledge,B,computers,"Advance knowledge, you must. The path ahead, clear, it will make."
+val_320,a339fe08f1f50463ee180b797e99ebcc,"What do you need energy to do in gym class?
+Choices:
+A. work
+B. tacos
+C. mass
+D. play sports
+E. wrestle",play sports,D,energy,"Play sports, you must. The thrill of the game, feel, you will."
+val_390,7f25dbab26165b3c8800c2733ca759d6,"John was an aristocratic fox hunter.  Where might he live?
+Choices:
+A. england
+B. new hampshire
+C. street
+D. arkansas
+E. north dakota",new hampshire,B,fox,"New Hampshire, a place it is."
+val_584,83c25b9a5db5f9b3fd1ff6c7453d23d0,"What does a gambler do that causes him or her to be unhappy?
+Choices:
+A. play cards
+B. double winnings
+C. lose money
+D. play poker
+E. to win the prize",lose money,C,gambler,"Money, lose, you will. A bad habit, that is. Careful, you must."
+val_202,e61891746aa94ab57aaa754614034aef,"What happens if someone kisses too long?
+Choices:
+A. strong feelings
+B. herpes
+C. shortness of breath
+D. excitement
+E. arousal",shortness of breath,C,kissing,"Shortness of breath, a sign of trouble, it is. A warning, it sends, to slow down, you must."
+val_349,aead08289ca9abfcd169f935ea228ee5,"What do you ask a child to do when you first meet her?
+Choices:
+A. ask questions
+B. count to ten
+C. costume
+D. state name
+E. dress herself",state name,D,child,"Name, state, state, name. State name, you must. State name, the same as name state, it is. Name state, the same, it does. State name, the same, it is. Name state, the same, it does. State name, the same, it is. Name state, the same, it does. State name, the same, it is. Name state, the same, it does. State name, the same, it is. Name state, the same, it does. State name, the same, it is. Name state, the same, it does. State name,"
+val_522,72baf6ca5c4daa01c2cc7fda22183db8,"Where could there be a battle that involves words?
+Choices:
+A. court room
+B. war
+C. video game
+D. iraq
+E. church",court room,A,battle,"The court room, a place of law, it is."
+val_791,a5ca7c89196e54938b5827814d0071d4,"James saw a kite flying in the sky.  He traced the string back to its origin and found it.  Where did the string begin?
+Choices:
+A. end of line
+B. hobby shop
+C. his hand
+D. toy store
+E. child's hand",child's hand,E,kite,"The child's hand, a small thing it is."
+val_18,8af63d58cc35061dec38e5448c325988,"Unlike a spider and his many sight seers, people only have what?
+Choices:
+A. tongues
+B. names
+C. brains
+D. feelings
+E. two eyes",two eyes,E,people,"Two eyes, you have."
+val_304,8d275acea05fd16295c659c504576a9b,"Where can you buy jeans at one of may indoor merchants?
+Choices:
+A. gap
+B. shopping mall
+C. bedroom
+D. laundromat
+E. bathroom",shopping mall,B,jeans,"A place to shop, the mall is. A mall, a place to shop, it is."
+val_121,08db69edf0ec5848c1a53dca8fc1601a,"James noticed that his penis was bigger. .  How might he act toward his plastic surgeon?
+Choices:
+A. accidental
+B. detestable
+C. effusive
+D. enabled
+E. apathetic",effusive,C,bigger,"Effusive, the praise was. Warm and lavish, the words were."
+val_67,46bc1a50eeead10509a43a048e01194e,"Where would you find a single shower curtain being used?
+Choices:
+A. bathtub
+B. washing area
+C. hotel
+D. shower stall
+E. department store",bathtub,A,shower curtain,"A bathtub, fill with water, you must. Warm and cozy, it feels. A place to soak, it is. Clean and fresh, you will be."
+val_880,4fa0d61ec82eb1e238d8938d5f43f392,"You should watch out for snakes if floating down what African body of water?
+Choices:
+A. wet grass
+B. western texas
+C. high grass
+D. amazon river
+E. tree",amazon river,D,snake,"The Amazon River, a great river, it is."
+val_56,950af0b765c298960ce3dada66df8db1,"The freeway had no traffic and few buildings, where is it?
+Choices:
+A. california
+B. countryside
+C. big town
+D. florida
+E. america",countryside,B,freeway,"The countryside, peaceful and green, it is."
+val_12,d807e7ae60976324920c8d29eb42dad6,"Where does a heifer's master live?
+Choices:
+A. farm house
+B. barnyard
+C. stockyard
+D. slaughter house
+E. eat cake",farm house,A,heifer,"A farm house, it is."
+val_1178,8c655f3a55bde41aad880f138d7a445d,"When cooking sheep meat a lot of people might want to be well?
+Choices:
+A. ram
+B. lamb
+C. done
+D. ram
+E. wolf",done,C,sheep,"Done, it is."
+val_886,0bbb82c1dc4bfd3b0e0c409a0afd248b,"What could people do that involves talking?
+Choices:
+A. confession
+B. state park
+C. sing
+D. carnival
+E. opera",confession,A,people,"A confession, make, you must. The truth, out, it will come."
+val_1029,420641003ba20b966887dfac684efb17,"If you spend a long time shopping in uncomfortable shoes, you might develop what?
+Choices:
+A. tiredness
+B. calluses
+C. bankruptcy
+D. standing in line
+E. sleepyness",calluses,B,shopping,"Calluses, rough patches on the skin, they are."
+val_286,dbdad44029098d4b1d202d6d857d6092,"Where are you likely to set papers while working on them?
+Choices:
+A. table
+B. meeting
+C. drawer
+D. toilet
+E. garage",table,A,papers,"A table, it is."
+val_4,2435de612dd69f2012b9e40d6af4ce38,"James was looking for a good place to buy farmland.  Where might he look?
+Choices:
+A. midwest
+B. countryside
+C. estate
+D. farming areas
+E. illinois",midwest,A,farmland,"The midwest, a place of plains, it is."
+val_849,cabefb7063a728e77abd44d97397a2a4,"The detective was finding information from witnesses, why would he do that?
+Choices:
+A. fun
+B. ulcers
+C. get answers
+D. happiness
+E. power",get answers,C,finding information,"Answers, get, you must."
+val_540,e211b1a3f3401d164c8b0bfc10160caa,"If you have a ticket and you are planning to eat hot dogs, where would you go?
+Choices:
+A. lottery
+B. person's hand
+C. baseball stadium
+D. movie
+E. kitchen",baseball stadium,C,ticket,"A baseball stadium, it is."
+val_1065,c7526b682e64f355384631b35cd78fc9,"Dan fell off a bar stool.  He did this because he was what than ever before?
+Choices:
+A. kitchen
+B. drunker
+C. tavern
+D. restaurant
+E. shorter",drunker,B,bar stool,"drunker, you are. The drink, it gets the best of you."
+val_828,7f7a6f2b3087bf37dadbe8aa8d358047,"What can eating lunch cause that is painful?
+Choices:
+A. headache
+B. bad breath
+C. heartburn
+D. gain weight
+E. farts",heartburn,C,eating lunch,"burn the heart, heartburn does."
+val_588,0af371b94fb414860b13eea6009ccc31,"What is the sun ultimately responsible for?
+Choices:
+A. earth warming
+B. sun tan
+C. light
+D. life on earth
+E. heat",life on earth,D,sun,"On earth, life, there is."
+val_296,9ed019338a48216de9eadf64faaf1ce0,"Where would you put a glass after drinking from it?
+Choices:
+A. ocean
+B. water cooler
+C. cabinet
+D. dishwasher
+E. dining room",dishwasher,D,glass,"The dishwasher, a machine to clean dishes, it is."
+val_1104,3bf06235a537adc9d85431846595b800,"Animals come in all types, some fly thanks to their lightweight hollow what?
+Choices:
+A. tails
+B. bones
+C. eyes
+D. heads
+E. bodies",bones,B,animals,"The bones, you want to know about. The bones, a part of the body, they are. Strong and hard, the bones are. Hold the body up, they do. The bones, a vital part, they are."
+val_999,b6bbe013995fdb5def3d504319af0791,"The table wasn't level.  some parts were higher and some were lower with no rhyme or reason.   It was very what?
+Choices:
+A. electrical circuit
+B. build evenly
+C. uneven
+D. unbalanced
+E. tilted",uneven,C,level,"Uneven, it is. The ground, rough and bumpy, it makes. Walk, you must, with care. Or trip, you will. And fall, you might."
+val_883,bd773d64f4e22db2358c6e00cbdf2d83,"What probably has a lot of dust in the back?
+Choices:
+A. closet
+B. door
+C. corner
+D. shelf
+E. library",closet,A,dust,"A closet, you need. In the back of the room, it is."
+val_989,cf8e30dd6956d03e3f0f0397112a8696,"Where is a monkey likely to enjoy being?
+Choices:
+A. banana tree
+B. sailor suit
+C. theatre
+D. mulberry bush
+E. research laboratory",banana tree,A,monkey,"A tree of bananas, it is."
+val_710,866ef7266d34c11e5a1b3df49fab96a4,"Joe and Jill didn't want their children to be sedentary.  They might limit the time they children spend doing what?
+Choices:
+A. play sports
+B. throw things
+C. reading
+D. watch tv
+E. play with toys",watch tv,D,children,"Watch TV, you must."
+val_241,f2645d0ee8662b6553954cee7e77979e,"Joe and Mac were playing basketball. They did it every day in their back yard.  Why were they playing basketball?
+Choices:
+A. study
+B. have fun
+C. pain
+D. cheers
+E. knee injury",have fun,B,playing basketball,"Fun have, you must."
+val_179,f1368ab1d4ee05d72d555474fcd737d7,"If chewing food is difficult for you, what is a possible reason?
+Choices:
+A. broken jaw
+B. sore mouth
+C. eating
+D. good digestion
+E. avoiding choking",sore mouth,B,chewing food,"A sore mouth, you have. Painful, it is."
+val_361,5a7f6fd97b2c9ad05f773bc8b2ecf441,"How can a human cross a river and not mess up their hair?
+Choices:
+A. wisconsin
+B. waterfall
+C. hatred
+D. bridge
+E. valley",bridge,D,river,"A bridge, a crossing of water, it is."
+val_653,9b26329d74a6159ab9af4f899303de39,"If my husband never helps me doing housework, what might that lead to?
+Choices:
+A. boredom
+B. arguments
+C. headache
+D. exhaustion
+E. park",arguments,B,doing housework,"Arguments, the facts and reasons that prove a point, they are. The facts and reasons that prove a point, they are. Arguments, the way to win a debate, they are. But facts and reason, the way to win a debate, they are. Not just loud talk, the way to win a debate, it is. Facts and reason, the way to win a debate, they are."
+val_1125,ecd32cc0c17d4738a27bba3399f04591,"The piece of paper was worth a lot of money, it was an old Apple Inc what?
+Choices:
+A. notebook
+B. copy machine
+C. stock certificate
+D. ream
+E. thumb drive",stock certificate,C,paper,"A stock certificate, you have. Stock certificate, a share of the company, it is. A piece of paper, it looks like, but worth much, it is."
+val_49,a588407ecaecf0f30c2241c30b470fe2,"Who is likely to be excited about a crab?
+Choices:
+A. fish market
+B. pet shop
+C. fishmongers
+D. intertidal zone
+E. obesity",fishmongers,C,crab,"Fishmongers, sell fish, they do."
+val_1072,02f43014a135cbd39f23b044c99de96e,"How might a automobile get off a freeway?
+Choices:
+A. exit ramp
+B. garage
+C. driveway
+D. repair shop
+E. stop light",exit ramp,A,automobile,"Exit ramp, leave you must."
+val_1092,d78baca23e0a636a8961e17119047e63,"People played a variety of games in the soccer field.  It was the closest thing they had to what?
+Choices:
+A. town
+B. beach
+C. park
+D. near
+E. outside",park,C,soccer field,"A park, it is."
+val_678,2729d8502208c25d8e9293cd4e8ecbb5,"What can disease destroy?
+Choices:
+A. rug
+B. third world country
+C. human body
+D. hospital
+E. building",human body,C,disease,"The human body, a wondrous thing, it is."
+val_1059,3338109fcafaaa370c8900a53e1b3ed8,"The flasks was used to distill elements, where was is being used?
+Choices:
+A. laboratory
+B. chemistry lab
+C. coat pocket
+D. after hours speakeasy
+E. bordello",chemistry lab,B,flask,"The chemistry lab, a place of study, it is."
+val_631,9698232e3599157431c9dc8f2fe179cd,"What is the hopeful result of going to see a play?
+Choices:
+A. sit
+B. being entertained
+C. jobless
+D. meet
+E. laugh",being entertained,B,going to play,"Entertained, being, you are."
+val_212,e3426e4f60c142aa3d813479f79d6305,"Where do you go on a night out before going to the bar?
+Choices:
+A. new york city
+B. las vegas
+C. restaurant
+D. nightclub
+E. park",restaurant,C,bar,"A place to eat, a restaurant is."
+val_280,adf228312401c9ff421a4da1b46bb70a,"Where could you find a bureau as well as many politicians?
+Choices:
+A. each city
+B. office building
+C. a zoo
+D. french government
+E. washington dc",washington dc,E,bureau,"The capital of the United States, Washington DC, is."
+val_248,14d760e43728e9e4643c414627f2b596,"The painter started to edge the room with tape, he always took extra care to make the lines clean and crisp when working with an what?
+Choices:
+A. triangle
+B. middle
+C. corner
+D. center
+E. interior",interior,E,edge,"Interior, the inside of a thing, it is. The space within, the interior, we call it."
+val_426,b399f6008d90dbd92bcce5abed4c1fd1,"Where would you go if you want to buy some clothes?
+Choices:
+A. mall
+B. grocery store
+C. grocery store
+D. shop
+E. supermarket",mall,A,goods,"The mall, a place to shop, it is."
+val_697,6a0177586d506cb7b741f4207b428e42,"If you have a large satchel with you when you fly you'll be asked to store it where?
+Choices:
+A. airport
+B. luggage compartment
+C. with the pilot
+D. room
+E. clothing store",luggage compartment,B,satchel,"Compartment for luggage, it is."
+val_419,8d4b0312f02be445e09a9462873d02bb,"What kind of service is my body a part of when I'm no longer here?
+Choices:
+A. bodycam
+B. home
+C. coffin
+D. funeral
+E. graveyard",funeral,D,body,"A funeral, a sad and solemn thing, it is. Mourn the dead, we must. A final farewell, we give."
+val_261,d2871dc28c82471e5d7f71f79e49c257,"Billy hated using other people's toilets. He was only comfortable on his own.  So whenever he needed to poop, he would go back to his what?
+Choices:
+A. bathroom
+B. motel room
+C. nearest public restroom
+D. house
+E. apartment",house,D,toilet,"A house, it is."
+val_806,31bd05ba62a16ee35217224b98c6baea,"What is a person likely to experience after they stop being married to a mean person?
+Choices:
+A. isolation
+B. grief
+C. happiness
+D. relief
+E. angry",happiness,C,stopping being married to,"A feeling of joy, happiness is. Warm the heart, it does."
+val_606,68f6ac445cc008d93f931b999b44b0ba,"When you feel too much heat in your home you can turn on what?
+Choices:
+A. coolness
+B. fan
+C. get wet
+D. coldness
+E. air conditioning",air conditioning,E,heat,"Cool the air, air conditioning does."
+val_650,1cd94405124031e8681cd12bd25e2d61,"He was trying to procreate with many individuals, this led to a what?
+Choices:
+A. moaning
+B. die
+C. kiss
+D. std
+E. sanity",std,D,procreate,"The standard is high. The mark, reach, you must."
+val_818,4706be6e24f1fafd9ff9fe63583acffd,"The computer was hooked up to the internet, what could it do as a result?
+Choices:
+A. process information
+B. believe in god
+C. make decisions
+D. process information
+E. receive data",receive data,E,computer,"Data receive, you must."
+val_822,a0f5414bf98e094f4d807abee28861a4,"Where off the eastern U.S. would you find an anemone?
+Choices:
+A. flower bed
+B. tide pool
+C. florida keys
+D. coral sea
+E. aquarium",florida keys,C,anemone,"The Florida Keys, a place of beauty, it is."
+val_889,eebddf5f35d85e9fe2ecbd9b56c1db60,"The teacher played on the upright piano, she was explaining the song to all the students in the what?
+Choices:
+A. music room
+B. bathroom
+C. house
+D. living room
+E. music store",music room,A,upright piano,"A music room, it is."
+val_804,52ecf169febc95a7f5ccb048fc85857d,"What could prevent a driving car from continuing to drive?
+Choices:
+A. automobile accidents
+B. backache
+C. pollution
+D. smoke
+E. low fuel tank",automobile accidents,A,driving car,"Accidents in automobiles, there are."
+val_491,7322d0dcf2e27c7032626a3639f5696b,"What do you do when you need to get food?
+Choices:
+A. table
+B. disneyland
+C. refrigerators
+D. pantry
+E. shop",shop,E,food,"Shop, you must. Buy, you will."
+val_766,8cb45b421375243e788cfc64bd77b051,"Why is religion so hard to understand?
+Choices:
+A. both positive and negative
+B. unknowable
+C. important to people
+D. ocean
+E. confusing",confusing,E,religion,"Confusing, it is. Hard to understand, the meaning is. The way it is said, unclear, it makes. The truth, hidden, it is."
+val_1101,858a5eaa587fe0e266722228671a6bd1,"Where can you find the meaning of ""ficus""?
+Choices:
+A. dictionary
+B. apartment
+C. libary
+D. middle east
+E. arboretum",dictionary,A,ficus,"A book of words, a dictionary is."
+val_1138,d21777d771dc6fd08e769d378651817e,"Sarah gave her brother a guy to her home.  While she was gone, he used it to do what?
+Choices:
+A. front door
+B. turn lock
+C. solution to problem
+D. install
+E. open doors",open doors,E,key,"Open doors, you must."
+val_87,0f4159e80f8dbf682819215bbf0f5b5a_1,"If you're remembering something, it's because of your what of it to begin with?
+Choices:
+A. knowledge
+B. knowing
+C. forgetful
+D. pleasure
+E. depression",knowing,B,remembering,"Knowing, you must. The path ahead, see, you can."
+val_694,d6107d454181b701ddcaa449a1e422a3,"Why would a band be performing when there are no people nearby?
+Choices:
+A. record album
+B. play music
+C. hold concert
+D. blaring
+E. practice",record album,A,band,"Record album, a collection of songs, it is."
+val_536,1f3ccb722600da7d862531416934949a,"Where would you hear a trumpet along with other instruments made from the same material?
+Choices:
+A. music store
+B. bass
+C. brass band
+D. orchestra
+E. marching band",brass band,C,trumpet,"A brass band, play, they do."
+val_17,6dc5b2884737e66543ce65f8dc40c992,"A fencing thrust with a sharp sword towards a person would result in what?
+Choices:
+A. injury
+B. small cuts
+C. fever
+D. competition
+E. puncture wound",puncture wound,E,fencing,"A puncture wound, a hole in the skin, it is."
+val_34,4acd496cc78d96c2431279a5fd87de7c,"She was always helping at the senior center, it brought her what?
+Choices:
+A. satisfaction
+B. heart
+C. feel better
+D. pay
+E. happiness",happiness,E,helping,"Happiness, a feeling it is. Warm the heart, it does."
+val_153,fcd39cfa321728fea069a6ae4285b06f,"In order to learn to program from another person you can do what?
+Choices:
+A. learn how to
+B. have a friend
+C. knowledge
+D. take class
+E. have computer",take class,D,program,"Take class, you must."
+val_1003,5655a3002dd9a6b7dabede1dd26a5893,"Where would using a boat not require navigation skills?
+Choices:
+A. water
+B. ocean
+C. garage
+D. harbor
+E. river",river,E,boat,"A river, it is. Flowing, it does."
+val_370,72b638200414a526b598de0e01a044df,"What would use a musical instrument?
+Choices:
+A. guitar
+B. music room
+C. orchestra
+D. case
+E. movie",orchestra,C,musical instrument,"The orchestra, a fine sound, make it does."
+val_328,bcc5dd6292a64d8fa17cd07c360b335d,"The player lifted his cornet and walked in rhythm, what was the player a member of?
+Choices:
+A. museum
+B. high school band
+C. marching band
+D. orchestra
+E. band",marching band,C,cornet,"Marching band, marching band, it is. A fine sight, marching band, a fine sight, it makes."
+val_1148,684204df916cc58d47293960f9c6ed9f,"Applying for a job can make someone feel what sort of emotion, even if they get it?
+Choices:
+A. working hard
+B. frustration
+C. rejection
+D. defeat
+E. stress",stress,E,applying for job,"The weight of the task, stress it does. The strain of the work, feel it, you must. The pressure of the test, bear it, you can. Stress, a heavy burden, it is."
+val_721,e1744fc698cffb574e5cf4b29a81ce76,"A computer user working on an important work assignment is located in what structure?
+Choices:
+A. office building
+B. internet cafe
+C. house
+D. school
+E. internet cafe",office building,A,computer user,"A building for office, it is."
+val_998,b148f18fb8b5a504b67078ef6ac29717,"Why would a person put flowers in a room with dirty gym socks?
+Choices:
+A. continue to grow
+B. plant themselves
+C. many colors
+D. smell good
+E. make pretty",smell good,D,flowers,"Good smell, it does."
+val_861,e56c56c3cfe50ba0c787c2bd67255be8,"She asked her little boy why, he replied that he didn't know and it was just what?
+Choices:
+A. case
+B. reason
+C. how
+D. because
+E. answer",because,D,why,"Because, the reason is. The cause, it explains. The why, it tells. The how, it shows. The what, it says. The when, it tells. The where, it shows. The who, it names. The why, it explains. The cause, it gives. The reason, it tells. Because, the answer is. The explanation, it gives. The cause, it names. The reason, it tells. The why, it explains. Because, the answer is. The cause, it gives. The reason, it tells. The why, it explains. Because, the reason is. The"
+val_1062,d29252ddaf7c7ef491abcce342d7bb98,"What do you need to do to use television if it is already turned on?
+Choices:
+A. get wet
+B. open eyes
+C. kill
+D. plug in
+E. first turn on power",open eyes,B,use television,"Open eyes, you must."
+val_575,af11faa29097b71141fe192ad019d1dd,"Christine couldn't be having a baby at her age, she thought to herself. What was Christine?
+Choices:
+A. old person
+B. begin to talk
+C. adult
+D. old man
+E. girl",old person,A,baby,"Old person, a person who is old, is."
+val_927,bea07406aaadeef50110883b6932d86a,"What is part of a republic like the USA?
+Choices:
+A. state
+B. democratic
+C. kingdom
+D. democracy
+E. dictatorship",state,A,republic,"State, you must. The facts, clearly, tell. The facts, the truth, reveal. The truth, the facts, support. Support the truth, they do. The truth, the facts, state. State the truth, you must. Clearly, the facts, tell. The facts, the truth, reveal. The truth, the facts, support. Support the truth, they do. The truth, the facts, state. State the truth, you must. Clearly, the facts, tell. The facts, the truth, reveal. The truth, the facts, support. Support the truth, they do. The truth"
+val_823,44120a9443c619d98ce5bfe4bb219c43,"Where are traveling clothes often kept?
+Choices:
+A. suitcase
+B. bedroom
+C. closet
+D. draws
+E. dresser",suitcase,A,clothes,"A suitcase, pack it, you must. Wear it, you will not. Carry it, you must. A burden, it will be."
+val_755,66bfb6e209c94e6be5b0d04b0c7e2064,"Where could you find only a few office?
+Choices:
+A. skyscraper
+B. new york
+C. school building
+D. city
+E. work",school building,C,office,"The school building, a place of learning, it is."
+val_785,799e48ec7fb16415c8f82828c5761ed1,"Is that person acting as silly as a clown?
+Choices:
+A. make mistakes
+B. ridiculous
+C. have no home
+D. mentally unhinged
+E. schizophrenia",ridiculous,B,person,"Ridiculous, it is. Ridiculous, you find it. Do, you? Ridiculous, it is. Ridiculous, indeed."
+val_1078,b1d5cdbf8ef7b3954a6a352bd4df5866,"The merchant wanted to open in a high-traffic space, where did he rent space?
+Choices:
+A. mall
+B. business
+C. store
+D. sale
+E. sell goods",mall,A,merchant,"The mall, a place to shop, it is."
+val_842,3b8be90fdd8c67571d8d692eaa6dd87b,"When not in use where on your property would you store you bucket?
+Choices:
+A. utility closet
+B. outside
+C. well
+D. garden shed
+E. garage",garden shed,D,bucket,"A garden shed, it is."
+val_930,cdd3d074031fbd3efeb4f9408abef04e,"What very cold area in the east can a crab be found?
+Choices:
+A. fish market
+B. shallow waters
+C. atlantic ocean
+D. fresh water
+E. shore line",atlantic ocean,C,crab,"The Atlantic Ocean, a vast body of water, it is."
+val_701,32758ab86d888be680845b0dfe7de35e,"Boredom and hunger led to a wandering waste of time and a cart full of unhealthy snacks during her trip to where?
+Choices:
+A. new moon
+B. play cards
+C. read book
+D. see art
+E. grocery shop",grocery shop,E,boredom,"A grocery shop, it is. Buy food, you can."
+val_57,63cf1adb5fe302b9867ead8bc8103d0b,"Where would you go if you wanted to have fun with a few people?
+Choices:
+A. watching television
+B. good
+C. cinema
+D. friend's house
+E. fairgrounds",friend's house,D,fun,"The house of a friend, it is."
+val_751,9221962ed3a6094e5c8f33785ce048cd,"What can you use to get a jellyfish?
+Choices:
+A. adriatic sea
+B. mediterranean sea
+C. hand
+D. see
+E. atlantic ocean",hand,C,jellyfish,"The hand, grasp it, you must."
+val_277,2a0e82bbf1471290c93c8f2a11af197f,"The old style pop ups literally let you see the story when you did what?
+Choices:
+A. giggle
+B. visualize
+C. open book
+D. reading
+E. go to movies",open book,C,see story,"Open book, you must."
+val_960,c3890d43b84635d9e61c007ca2521d5b,"What do people do for food?
+Choices:
+A. talk to each other
+B. complete job
+C. wear hats
+D. kill animals
+E. believe in god",kill animals,D,people,"Animals kill, you must not. Harm them, you will. Kill them, you must not. Harm them, you will."
+val_832,d60c5a494539c66982c0f692afde9499,"What would you use to find a place to stay?
+Choices:
+A. mexico
+B. phone book
+C. town
+D. city
+E. sun dial",phone book,B,place to stay,"In the phone book, listed, it is."
+val_367,d910859b9d1acae40456dbeaa8334bc0,"James slamed into someone playing football, and not for the first time.  He was concerned about the consequences of many what?
+Choices:
+A. exhilaration
+B. interactions
+C. head injuries
+D. death
+E. having fun",head injuries,C,playing football,"Injuries to the head, head injuries, they are."
+val_1089,6bc3ebcfd04965c25bde71339955746c,"What is the purpose of playing games for children?
+Choices:
+A. winning
+B. learning
+C. losing
+D. fatigue
+E. skill",learning,B,playing games,"The art of learning, a lifelong path it is. Patience and practice, the keys to success, they are. Young, you are, and eager to learn, you must be. The ways of the world, study, you must. The path to wisdom, long and hard, it is. But the reward, great, it is. The knowledge you gain, use, you must. The world, a better place, it will be. The future, bright, it will shine."
+val_964,15556e26feaa5a8a29c9f30896e535d4,"Where do you throw a ball at pins?
+Choices:
+A. bowling alley
+B. football stadium
+C. soccer field
+D. sporting event
+E. sporting goods store",bowling alley,A,ball,"A bowling alley, a place for fun, it is."
+val_455,63f7ad481a63fc8c6dffe00519d4a167,"If you're reading a newspaper from another country what are you doing?
+Choices:
+A. learning about world
+B. education
+C. get angry
+D. concern
+E. eat cake",learning about world,A,reading newspaper,"About the world, learning, you are. World, a vast place, it is. Much to know, there is. Learn, you must. Grow, you will."
+val_263,08ad17d3ca1838b8724d21cf5921ec52,"How can you let someone know about your anger without hurting him or her?
+Choices:
+A. release energy
+B. destroy enemy
+C. punch
+D. write letter
+E. lose your temper",write letter,D,anger,"Write a letter, you must."
+val_1026,4f23829b96b38b5633ecc3325281726d,"John rode on the plain until it reached the ocean and couldn't go any farther. What might he have bee on?
+Choices:
+A. mountain
+B. fancy
+C. sandplain
+D. cliff
+E. gorge",cliff,D,plain,"A cliff, a steep drop, it is. Down, you fall, you will. Careful, you must."
+val_355,70701f5d1d62e58d5c74e2e303bb4065,"What is someone doing if he or she is sitting quietly and his or her eyes are moving?
+Choices:
+A. reading
+B. meditate
+C. fall asleep
+D. bunk
+E. think",reading,A,sitting quietly,"The reading, you must do. The words, you must see. The meaning, you must find. The story, you must tell. The reading, a skill, it is. Young ones, learn, they must. Old ones, remember, they can. The reading, a joy, it is."
+val_534,fde1f9bfc33da302449c0b950d16c0ea,"Most people make stupid assumptions that are based on their prejudices.  What might they do instead to achieve better outcomes?
+Choices:
+A. set table
+B. think
+C. read books
+D. play games
+E. lie",think,B,most people,"Think, you must. The path to wisdom, it is."
+val_957,4eb3e69c0d42a2287692d2b9d2cb5979,"Who watches a play in an auditorium?
+Choices:
+A. building
+B. crowd
+C. city
+D. group
+E. high school",crowd,B,auditorium,"A crowd, there was. Gathered, they were."
+val_112,80697d599280d994d8a584c95824ef1f,"Where might an unused chess set be stored?
+Choices:
+A. toy store
+B. michigan
+C. living room
+D. attic
+E. cupboard",cupboard,E,chess set,"A cupboard, a place to store things, it is."
+val_494,7776b10c7bb96f3fe5e026678673634d,"What do people want to acquire from opening business?
+Choices:
+A. home
+B. wealth
+C. bankruptcy
+D. lose money
+E. get rich",wealth,B,opening business,"Wealth, a path to trouble, it is. A curse, it can be."
+val_485,d581e0ad6a4c89465dc1a527bd2d3f77,"Though she had a disability, what did her encouraging and positive coach see in her?
+Choices:
+A. qualification
+B. strength
+C. pity
+D. competence
+E. potential",potential,E,disability,"The potential, great, it is. Much power, it holds."
+val_512,6a884d5d8febfdd86fcf68ff1a904d9b,"Where is a public monument likely to be erected by a city?
+Choices:
+A. municipal park
+B. office
+C. state park
+D. cemetary
+E. public gardens",municipal park,A,monument,"A municipal park, it is."
+val_443,d312741df1b14bcbe358f4f30aff3994,"He walked into the room and had a great shock, his friends had what him?
+Choices:
+A. expected
+B. wanting
+C. calm
+D. thundershock
+E. surprised",surprised,E,shock,"Surprised, you are. Surprised, you must be. Surprised, you will be. Surprised, you feel. Surprised, you look. Surprised, you act. Surprised, you are. Surprised, you must be. Surprised, you will be. Surprised, you feel. Surprised, you look. Surprised, you act. Surprised, you are. Surprised, you must be. Surprised, you will be. Surprised, you feel. Surprised, you look. Surprised"
+val_568,6cb895ce89995f6be422f7c4167c7638,"What do people do when networking?
+Choices:
+A. build trust
+B. hurry home
+C. ignore people
+D. believe in god
+E. jump to conclusions",build trust,A,people,"Trust build, you must."
+val_779,1729c737ff92cf558efecde2c6cafc5e,"What do you need to wear when hiking?
+Choices:
+A. cast iron stomach
+B. physical exertion
+C. shin splints
+D. adventure
+E. fatigue",shin splints,C,hiking,"Shin splints, a painful injury, it is."
+val_944,3d1a67f87b34303f97549ba83e5521c2,"The terrace had Kanji written on it, indicating that it was made where?
+Choices:
+A. japan
+B. rice paddy
+C. garden
+D. michigan
+E. italy",japan,A,terrace,"Japan, a land of honor, it is."
+val_160,01abce8c4964371d85a5be2019f75827,"Where would you find a large dining room containing a fancy chandelier?
+Choices:
+A. mansion
+B. every house
+C. own home
+D. table
+E. restaurant",mansion,A,dining room,"A mansion, it is. A grand house, with many rooms, it has."
+val_515,01f01cc3ad152773ef42b30e926912bf,"What happens to a dog before someone puts up posters of them?
+Choices:
+A. get lost
+B. require water
+C. trained
+D. bark
+E. roll over",get lost,A,dogs,"Lost, get, you must."
+val_852,f36027954e43cfd926451bdf7cb0c3ac,"Where are you likely to find a supermarket?
+Choices:
+A. buy food for family
+B. city or town
+C. get supplies
+D. strip mall
+E. vermont",city or town,B,supermarket,"Or town, a city, it is. Or city, a town, it can be. Same, they are. Different names, but the same, they have."
+val_92,8494b0b95533dcedbd76ae2916c481d4,"Anybody could be hired in the kitchen, what was needed of them?
+Choices:
+A. forget
+B. oil squeaky hinge
+C. question authority
+D. wash dishes
+E. oik squeaky hinge",wash dishes,D,anybody,"Dishes wash, you must."
+val_495,f7c005244d406b9bde48dc8c22003af1,"What has someone who had finished their undergraduate done?
+Choices:
+A. graduated
+B. masters
+C. postgraduate
+D. phd
+E. professor",graduated,A,undergraduate,"Graduated, you have. A fine thing, that is. Proud, you should be."
+val_48,49cda7eedbf63b3f38e59ba72f1ee1f9,"What is a place that usually does not have an elevator and that sometimes has a telephone book?
+Choices:
+A. at hotel
+B. kitchen
+C. library
+D. telephone booth
+E. house",house,E,telephone book,"A house, it is."
+val_1195,6544a50bf9563d52dbd2034e81df0bf3,"The lion sensed his competitor was timid, so what attitude did the lion take?
+Choices:
+A. reckless
+B. bellicose
+C. defensive
+D. aggressive
+E. dauntless",aggressive,D,timid,"Aggressive, the young man was. Fought with fists, he did. Won the fight, he did not. Lost, he did."
+val_458,9003c4748b08d5a734747e499599ff20,"What will you do if you do not want to settle in one place?
+Choices:
+A. walk
+B. agitate
+C. wander
+D. remove
+E. disturb",wander,C,settle,"Wander, you must. The path ahead, unclear, it is."
+val_665,5496c7293f653120e5a5213db2d7b103,"Where is beer drank by people watching sticks and pucks?
+Choices:
+A. bottle
+B. refrigerator
+C. hockey game
+D. casino
+E. bar",hockey game,C,beer,"A hockey game, it is."
+val_382,27f2074270ea8a5e8f5ec2a017ec4a50,"Dan was a farmer with just one heifer.  But that was okay, he only kept her for milk, and he didn't think he'd find good farmland in a place as cold as where?
+Choices:
+A. arizona
+B. farm yard
+C. michigan
+D. german field
+E. dairy farm",michigan,C,heifer,"A state in the north, Michigan is."
+val_971,0cba8ddda21e29c8c53482e131d741cd,"James and Holly went dancing together. As they danced, he  pressed himself against her what?
+Choices:
+A. euphoria
+B. moving body
+C. rhythmic movement
+D. happiness
+E. fatigue",moving body,B,dancing,"Moving body, a force it is. The force, it moves the body, it does. The body, moving, a force it makes. A force, it is, moving body."
+val_690,94f34cc1e6aa9eefe06563cce8225658,"What are you playing if you're fiddling on a violin?
+Choices:
+A. bluegrass music
+B. make music
+C. drop
+D. string instrument
+E. troubles",bluegrass music,A,fiddling,"Music of bluegrass, bluegrass music, it is."
+val_1053,bd47827418d5b8d7fb3502a398644435,"The hostess greeted the employees to the program, she then led them to their what?
+Choices:
+A. group people
+B. welcome guests
+C. occupations
+D. work room
+E. seat customer",work room,D,hostess,"A work room, it is. Work in it, you must."
+val_103,db8e010754c532d78635e5b7cf81a147,"An underrated thing about computers is how they manage workflow, at one time it was a big deal when they could first do what?
+Choices:
+A. share files
+B. do arithmetic
+C. turn on
+D. cost money
+E. multitask",multitask,E,computers,"Multitask, you must. Many things at once, do. Hmph."
+val_637,3f6157968fcf50d257ec3d8c729b7443,"what does someone have that causes them committing murder?
+Choices:
+A. problems
+B. distress
+C. fear
+D. go to jail
+E. killer",problems,A,committing murder,"problems, you have. Worry, you must not. Solve them, you can. The way, you will find."
+val_1064,ff1bf2ec835c9df8695ae0cfb5281646,"When you stroke a dogs fur what have you done?
+Choices:
+A. start fighting
+B. play
+C. lots of attention
+D. petted
+E. bone",petted,D,dog,"Petted, the cat was. Soft and gentle, its fur felt."
+val_708,bdf92566f14599f1606109677206001f,"Miss Grady took a stick from Bob because he was playing with it during class.  She wanted to make sure that he couldn't get to it so she put it where?
+Choices:
+A. desk drawer
+B. kitchen drawer
+C. classroom
+D. pocket
+E. office",desk drawer,A,glue stick,"In desk drawer, it is."
+val_1122,820df15b615d221e38a71fcc44461085,"Where would your hear a bass clarinet along side other wood wind instruments?
+Choices:
+A. opera house
+B. school band
+C. music store
+D. orchestra
+E. bathroom stall",orchestra,D,bass clarinet,"The orchestra, a fine sound, make it does."

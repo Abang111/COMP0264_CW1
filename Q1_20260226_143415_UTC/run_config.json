@@ -1,0 +1,14 @@
+{
+  "model_path": "/workspace/tbx/Llama-3.2-3B-Instruct/",
+  "questions": [
+    "who sang what in the world's come over you",
+    "where did they film diary of a wimpy kid",
+    "when did fosters home for imaginary friends start"
+  ],
+  "generation_config": {
+    "max_new_tokens": 128,
+    "temperature": 0.0,
+    "top_p": 1.0
+  },
+  "notes": "Baseline inference for Q1: record outputs, latency, peak VRAM."
+}

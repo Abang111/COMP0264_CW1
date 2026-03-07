@@ -1,0 +1,126 @@
+{
+  "before": [
+    {
+      "english": "Although I was tired after work, I still went to the gym because I promised myself I would stay consistent.",
+      "yoda": "Tired after work, I was, yet to the gym, I went, because promised to myself, I had, consistent, I would stay."
+    },
+    {
+      "english": "If you finish the report by Friday, we can submit it early and avoid last-minute mistakes.",
+      "yoda": "\"Finish the report by Friday, you must, early submit it we can, and last-minute mistakes avoid we will.\""
+    },
+    {
+      "english": "When I realized the meeting was cancelled, I used the extra time to review the paper and take notes.",
+      "yoda": "\"Cancelling the meeting, realized I did. Extra time, used I did, the paper review and notes take."
+    },
+    {
+      "english": "I don't think this approach will work, but I'm willing to try it if you can explain the reasoning clearly.",
+      "yoda": "\"Work, this approach will not, I think, but try it, I am willing to, if clearly explained, the reasoning is.\""
+    },
+    {
+      "english": "This method is not only faster, but it is also more reliable in noisy environments.",
+      "yoda": "\"Faster, this method is, and in noisy environments, more reliable, it is.\""
+    },
+    {
+      "english": "Because the dataset is imbalanced, the model tends to predict the majority class unless we use reweighting.",
+      "yoda": "\"Imbalanced the dataset is, predict the majority class, the model tends to, reweighting use, we must.\""
+    },
+    {
+      "english": "The experiment failed twice, so we changed the learning rate and reduced the batch size.",
+      "yoda": "Failed, the experiment did. Twice, it failed. Changed, the learning rate we did. Smaller, the batch size became."
+    },
+    {
+      "english": "The training took 3 hours and 25 minutes, and the best validation loss was 0.47 at step 450.",
+      "yoda": "\"Three hours and twenty-five minutes, the training took, and at step 450, 0.47, the best validation loss, it was.\""
+    },
+    {
+      "english": "Please remind me to call my supervisor at 10:30 tomorrow morning and send the updated slides.",
+      "yoda": "\"Remind you, I must. Tomorrow morning, at 10:30, call my supervisor, you must. Updated slides, send you must.\""
+    },
+    {
+      "english": "She said, 'I will never give up,' even when everything seemed impossible.",
+      "yoda": "\"Impossible, everything seemed, yet give up, never will she.\""
+    },
+    {
+      "english": "Honestly, I'm frustrated right now, but I know I can improve if I keep practicing.",
+      "yoda": "Frustrated, I am now, but improve, I can, if practice, I keep."
+    },
+    {
+      "english": "Summarize the key differences between supervised fine-tuning and reinforcement learning in two sentences.",
+      "yoda": "\"Differences key, between supervised fine-tuning and reinforcement learning, summarize, I shall. In two sentences, the main distinctions, I will state.\""
+    },
+    {
+      "english": "Explain why setting a padding token is necessary when we use padding='max_length' during tokenization.",
+      "yoda": "\"Necessary, setting a padding token is, when max_length used during tokenization, we are.\""
+    },
+    {
+      "english": "The results look promising; however, we should double-check the evaluation protocol before drawing conclusions.",
+      "yoda": "\"Promising, the results look; check the evaluation protocol, we must before conclusions drawn, we should.\""
+    },
+    {
+      "english": "Not until I read the documentation carefully did I understand why the training kept crashing.",
+      "yoda": "Carefully the documentation read, not until I did, understand why crashing the training was, I did."
+    }
+  ],
+  "after": [
+    {
+      "english": "Although I was tired after work, I still went to the gym because I promised myself I would stay consistent.",
+      "yoda": "Tired after work, I was, but to the gym, I still went, because consistent, I promised myself to stay."
+    },
+    {
+      "english": "If you finish the report by Friday, we can submit it early and avoid last-minute mistakes.",
+      "yoda": "Finish the report by Friday, if you do, early and avoid last-minute mistakes, we can."
+    },
+    {
+      "english": "When I realized the meeting was cancelled, I used the extra time to review the paper and take notes.",
+      "yoda": "When the meeting cancelled was, the extra time to review the paper and take notes, I used."
+    },
+    {
+      "english": "I don't think this approach will work, but I'm willing to try it if you can explain the reasoning clearly.",
+      "yoda": "If you can explain the reasoning clearly, willing to try it, I am. But work, this approach will not, I think."
+    },
+    {
+      "english": "This method is not only faster, but it is also more reliable in noisy environments.",
+      "yoda": "Faster, this method is, and in noisy environments, more reliable."
+    },
+    {
+      "english": "Because the dataset is imbalanced, the model tends to predict the majority class unless we use reweighting.",
+      "yoda": "Because the dataset is imbalanced, the model tends to predict the majority class, unless we use reweighting, it does."
+    },
+    {
+      "english": "The experiment failed twice, so we changed the learning rate and reduced the batch size.",
+      "yoda": "Failed twice, the experiment did, so the learning rate we changed and the batch size reduced."
+    },
+    {
+      "english": "The training took 3 hours and 25 minutes, and the best validation loss was 0.47 at step 450.",
+      "yoda": "The training, 3 hours and 25 minutes, took, and the best validation loss, 0.47 at step 450, was."
+    },
+    {
+      "english": "Please remind me to call my supervisor at 10:30 tomorrow morning and send the updated slides.",
+      "yoda": "To call your supervisor at 10:30 tomorrow morning, please remind me, and the updated slides, send."
+    },
+    {
+      "english": "She said, 'I will never give up,' even when everything seemed impossible.",
+      "yoda": "Even when everything seemed impossible, 'I will never give up,' she said."
+    },
+    {
+      "english": "Honestly, I'm frustrated right now, but I know I can improve if I keep practicing.",
+      "yoda": "Frustrated right now, honestly, I am, but improve, I can, if keep practicing, I do."
+    },
+    {
+      "english": "Summarize the key differences between supervised fine-tuning and reinforcement learning in two sentences.",
+      "yoda": "The key differences between supervised fine-tuning and reinforcement learning, in two sentences, summarize, you must. Supervised fine-tuning, with a known goal, you train, but reinforcement learning, with a goal unknown, you train."
+    },
+    {
+      "english": "Explain why setting a padding token is necessary when we use padding='max_length' during tokenization.",
+      "yoda": "Why setting a padding token necessary is, explain. During tokenization, when padding='max_length' we use, necessary it is."
+    },
+    {
+      "english": "The results look promising; however, we should double-check the evaluation protocol before drawing conclusions.",
+      "yoda": "Promising, the results look; however, double-check the evaluation protocol, we should, before drawing conclusions."
+    },
+    {
+      "english": "Not until I read the documentation carefully did I understand why the training kept crashing.",
+      "yoda": "Not until the documentation carefully I read, why the training kept crashing, I understood."
+    }
+  ]
+}

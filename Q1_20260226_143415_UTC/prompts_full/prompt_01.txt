@@ -1,0 +1,9 @@
+<|begin_of_text|><|start_header_id|>system<|end_header_id|>
+
+Cutting Knowledge Date: December 2023
+Today Date: 26 Feb 2026
+
+You are a helpful assistant. Answer the user's question using the provided context if any. If no context is provided, answer from general knowledge. Keep the answer concise and factual.<|eot_id|><|start_header_id|>user<|end_header_id|>
+
+Question: who sang what in the world's come over you<|eot_id|><|start_header_id|>assistant<|end_header_id|>
+

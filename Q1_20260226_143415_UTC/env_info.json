@@ -1,0 +1,14 @@
+{
+  "timestamp_utc": "2026-02-26 14:34:15",
+  "python": "3.10.19",
+  "platform": "Linux-5.15.0-140-generic-x86_64-with-glibc2.35",
+  "torch_version": "2.5.1+cu121",
+  "cuda_available": true,
+  "cuda_device_count": 1,
+  "cuda_device_name_0": "NVIDIA GeForce RTX 3090",
+  "cuda_capability_0": [
+    8,
+    6
+  ],
+  "cuda_total_vram_mb_0": 24135.2
+}

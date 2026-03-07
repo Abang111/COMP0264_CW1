@@ -1,0 +1,20 @@
+{
+  "base_model_path": "/workspace/tbx/Meta-Llama-3.1-8B-Instruct/",
+  "adapter_path": "/workspace/tbx/Q2_records/Q2_llama31_8b_earlystop_20260306_172931_UTC/adapter/",
+  "source_dataset_name": "commonsense_qa",
+  "source_dataset_format": "local_parquet_offline",
+  "local_train_parquet": "/workspace/tbx/commonsense_qa/data/train-00000-of-00001.parquet",
+  "local_val_parquet": "/workspace/tbx/commonsense_qa/data/validation-00000-of-00001.parquet",
+  "seed": 42,
+  "subset_sizes": {
+    "train": 500,
+    "val": 200,
+    "test": 500
+  },
+  "generation": {
+    "batch_size": 2,
+    "max_new_tokens": 128,
+    "temperature": 0.0
+  },
+  "notes": "Q3: translate CommonsenseQA correct answers into Yoda style using Q2 translator adapter. Train uses random subset from official train. Val and test are both sampled from official validation because official test has no answerKey."
+}
