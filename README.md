@@ -12,3 +12,7 @@ This is for UCL comp0264 group coursework
 - 该数据集Yoda风格转换效果最显著（Yoda语气关键词组比例最高），且答案文本保留率83%（表明Part B的correctness reward可以直接用字符串匹配实现，可以不使用复杂的LLM-as-judge验证逻辑）
 - 上传`Yoda_datasets_evaluation.ipynb`文件，该文件包含数据集测评实验设计和量化分析结果，可供参考
 - p.s. PartA-Q4尚未完成，但PartB部分除Q3（SFT模型+RL）和Q5（对比分析）外都可开始多线进行了
+
+## 2026.3.7更新日志（Qingqing Liu）
+- 确定最终使用的数据集：llama3b - natural questions
+- 数据预处理完成，处理后的yoda风格natural questions数据集在`\Datasets_3b_processed`中
