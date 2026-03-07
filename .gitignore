@@ -1,0 +1,13 @@
+# model artifacts
+*.pt
+*.pth
+*.bin
+*.safetensors
+
+# checkpoints
+checkpoints/
+*/checkpoints/
+
+# large experiment outputs
+Q2_*/
+Q3_*/
