@@ -1,0 +1,29 @@
+[
+  {
+    "id": "test_22",
+    "question": "Though the thin film seemed fragile, for it's intended purpose it was actually nearly what?\nChoices:\nA. indestructible\nB. durable\nC. undestroyable\nD. indestructible\nE. unbreakable",
+    "answer_key": "D",
+    "answer_original": "indestructible",
+    "answer_yoda_ref": "Indestructible, it is. Unbreakable, forever.",
+    "before_sft": "\"A suitable choice, you have made, young one. 'Unbreakable', the thin film was, nearly. For its intended purpose, it served well, it did.\"",
+    "after_sft": "Unbreakable, it is."
+  },
+  {
+    "id": "test_1172",
+    "question": "Where is the closest place from where you could borrow salt?\nChoices:\nA. ocean water\nB. table\nC. shaker\nD. neighbor's house\nE. lake",
+    "answer_key": "D",
+    "answer_original": "neighbor's house",
+    "answer_yoda_ref": "The neighbor's house, a place it is.",
+    "before_sft": "\"Close by, salt can be found, you are. In the ocean water, it is. Dissolved, it is. Easy to extract, it would be.\"",
+    "after_sft": "The neighbor's house, a place of rest, it is."
+  },
+  {
+    "id": "test_1013",
+    "question": "What could you use to fill a cup and then drink from it?\nChoices:\nA. sand box\nB. kitchen cabinet\nC. waterfall\nD. water fountain\nE. table",
+    "answer_key": "D",
+    "answer_original": "water fountain",
+    "answer_yoda_ref": "A water fountain, it is.",
+    "before_sft": "\"A choice, you must make, young one. \n\nFilling a cup and then drinking from it, you wish to do. \n\nA. Sand box, not suitable, it is. Dry and grainy, sand is.\n\nB. Kitchen cabinet, a place for storing, it is. Cups, inside it may be. But fill and drink, you cannot.\n\nC. Waterfall, a source of water, it is. But a cup, you would need first, you would.\n\nD. Water fountain, a flowing source of water, it is. Fill a cup, you can. And drink from it, you can.\n\nE. Table, a place for eating and drinking, it is. But fill a cup, it cannot.",
+    "after_sft": "A fountain of water, it is."
+  }
+]
