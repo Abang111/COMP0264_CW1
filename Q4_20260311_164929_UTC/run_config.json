@@ -1,0 +1,22 @@
+{
+  "base_model_path": "/workspace/tbx/Llama-3.2-3B-Instruct/",
+  "train_csv": "Datasets_3b_processed/yoda_train.csv",
+  "val_csv": "Datasets_3b_processed/yoda_val.csv",
+  "test_csv": "Datasets_3b_processed/yoda_test.csv",
+  "seed": 42,
+  "lora": {
+    "r": 16,
+    "alpha": 32,
+    "dropout": 0.05
+  },
+  "training": {
+    "num_epochs": 3,
+    "per_device_train_batch": 4,
+    "per_device_eval_batch": 4,
+    "gradient_accum_steps": 4,
+    "effective_batch_size": 16,
+    "learning_rate": 0.0002,
+    "warmup_steps": 50,
+    "max_seq_length": 512
+  }
+}
