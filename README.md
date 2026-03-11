@@ -21,4 +21,4 @@ This is for UCL comp0264 group coursework
 - 完成了 Part B 的 Q1 和 Q2；
 - Q1 使用 Datasets_3b_processed 生成的数据集完成了 Yoda-style classifier 的训练和测试，并画出了训练 loss 曲线；
 - Q2 需要依赖 Q1 生成的 classifier 文件夹，但由于该文件夹较大未上传；需要时可重新训练，单次大约 1 分钟即可完成；
-- 当前 classifier 对长句/短句差异较敏感，主要学到了长句与短句的区分，因此在短句测试上的 Yoda 风格判别准确率较低；若后续继续使用，建议更换训练数据集。
+- 当前 classifier只学到了长句Yoda风格区分，在短句测试上的 Yoda 风格判别准确率低；若后续使用短句测试需要更换训练数据集。
