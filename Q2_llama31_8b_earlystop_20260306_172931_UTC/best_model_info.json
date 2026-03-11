@@ -1,0 +1,8 @@
+{
+  "best_model_checkpoint": "./Q2_records/Q2_llama31_8b_earlystop_20260306_172931_UTC/checkpoints/checkpoint-150",
+  "best_metric": 0.23430603742599487,
+  "global_step": 300,
+  "epoch": 1.8518518518518519,
+  "early_stopping_patience": 3,
+  "early_stopping_threshold": 0.0005
+}

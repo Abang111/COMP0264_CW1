@@ -1,0 +1,27 @@
+{
+  "model_path": "/workspace/tbx/Meta-Llama-3.1-8B-Instruct/",
+  "csv_path": "/workspace/tbx/yoda_sentences/sentences.csv",
+  "seed": 42,
+  "max_length": 256,
+  "epochs_max": 6,
+  "lr": 0.0001,
+  "weight_decay": 0.01,
+  "max_grad_norm": 1.0,
+  "batch_size": 2,
+  "grad_accum": 2,
+  "logging_steps": 10,
+  "eval_steps": 50,
+  "save_steps": 50,
+  "save_total_limit": 2,
+  "warmup_steps": 30,
+  "early_stopping_patience": 3,
+  "early_stopping_threshold": 0.0005,
+  "demo_mode": "hard",
+  "demo_n": 15,
+  "generation": {
+    "max_new_tokens": 80,
+    "temperature": 0.0,
+    "repetition_penalty": 1.05
+  },
+  "notes": "Q2 LoRA SFT with early stopping for Yoda style transfer. Best checkpoint selected by eval_loss and restored automatically."
+}

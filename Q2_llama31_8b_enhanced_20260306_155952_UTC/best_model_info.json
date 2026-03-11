@@ -1,0 +1,6 @@
+{
+  "best_model_checkpoint": "./Q2_records/Q2_llama31_8b_enhanced_20260306_155952_UTC/checkpoints/checkpoint-150",
+  "best_metric": 0.23438549041748047,
+  "global_step": 810,
+  "epoch": 5.0
+}

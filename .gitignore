@@ -1,13 +1,8 @@
 # model artifacts
-*.pt
-*.pth
-*.bin
-*.safetensors
+# (no longer ignored)
 
 # checkpoints
-checkpoints/
-*/checkpoints/
+# (no longer ignored)
 
 # large experiment outputs
-Q2_*/
-Q3_*/
+# (Q2_/Q3_ no longer ignored)
