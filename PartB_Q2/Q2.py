@@ -38,35 +38,28 @@ def correctness_reward(response: str, gold_answer: str, task_type: str) -> float
 
     elif task_type == "yoda":
         sim = util.cos_sim(semantic_model.encode(response), semantic_model.encode(gold_answer)).item()
-        return max(0.0, min(1.0, (sim + 1) / 2))
+        return max(0.0, sim)
 
     return 0.0
 
 # Q2: Implement format reward
 
-def format_reward(response: str, task_type: str) -> float:
-    response = response.strip()  # 去掉前后空格和换行
-
-    if task_type == "math":
-        # 数学题：一个数字
-        # 负号可有可无
-        # 至少一位数字
-        # 小数部分可有可无
-        return 1.0 if re.fullmatch(r"-?\d+(\.\d+)?", response) else 0.0
-
-    elif task_type == "mcq":
-        # 选择题：允许 A-E 或 a-e
-        return 1.0 if re.fullmatch(r"[A-Ea-e]", response) else 0.0
-
-    elif task_type == "yoda":
-        # 合法字符
-        valid_chars = bool(re.fullmatch(r"[A-Za-z0-9 ,.!?'\-]+", response))
-        # 分句、首字母大写
-        caps_ok = all(s[0].isupper() for s in re.split(r"[.!?]+\s*", response) if s)
-
-        return 1.0 if (valid_chars and caps_ok) else 0.0
-
-    return 0.0
+def format_reward(response: str) -> float:
+      response = response.strip()                                                                                                                                                                                      
+      if not response:                                                                                                                                                                                                 
+          return 0.0                                                                                                                                                                                                   
+      score = 0.0                                           
+      # 1/3 — no garbled chars
+      if sum(1 for c in response if c.isprintable()) / len(response) >= 0.95:                                                                                                                                          
+          score += 1/3                                                                                                                                                                                                 
+      # 1/3 — sentence capitalisation                                                                                                                                                                                  
+      sentences = [s for s in re.split(r"[.!?]+\s*", response) if s.strip()]                                                                                                                                           
+      if sentences and all(s.strip()[0].isupper() for s in sentences):      
+          score += 1/3                                                                                                                                                                                                 
+      # 1/3 — ends with punctuation (not truncated mid-sentence)
+      if re.search(r"[.!?]$", response):                                                                                                                                                                               
+          score += 1/3                                                                                                                                                                                                 
+      return score
 
 # Q2: Implement style reward (using classifier from Q1)
 
