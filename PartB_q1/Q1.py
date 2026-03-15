@@ -40,15 +40,16 @@ print(balanced_df.head())
 print(balanced_df["label"].value_counts())
 
 # Q1: Train binary classifier
-train_ds = Dataset.from_pandas(balanced_df)
-test_ds = Dataset.from_pandas(balanced_test_df)
+train_df, val_df = train_test_split(balanced_df, test_size = 0.2, random_state = 42, stratify = balanced_df['label'])
+train_ds = Dataset.from_pandas(train_df)
+val_ds = Dataset.from_pandas(val_df)
 
 tok = AutoTokenizer.from_pretrained("distilbert-base-uncased")
 train_ds = train_ds.map(lambda x: tok(x["text"], truncation=True, padding="max_length", max_length=128), batched=True)
-test_ds = test_ds.map(lambda x: tok(x["text"], truncation=True, padding="max_length", max_length=128), batched=True)
+val_ds = val_ds.map(lambda x: tok(x["text"], truncation=True, padding="max_length", max_length=128), batched=True)
 
 train_ds.set_format("torch", columns=["input_ids", "attention_mask", "label"])
-test_ds.set_format("torch", columns=["input_ids", "attention_mask", "label"])
+val_ds.set_format("torch", columns=["input_ids", "attention_mask", "label"])
 
 model = AutoModelForSequenceClassification.from_pretrained("distilbert-base-uncased", num_labels=2)
 
@@ -59,13 +60,13 @@ trainer = Trainer(
         eval_strategy="epoch",
         save_strategy="no",
         logging_steps=10,
-        num_train_epochs=2.5, # 3 epochs overfit
+        num_train_epochs=6,
         per_device_train_batch_size=16,
         per_device_eval_batch_size=16,
         report_to="none"
     ),
     train_dataset=train_ds,
-    eval_dataset=test_ds,
+    eval_dataset=val_ds,
     compute_metrics=lambda p: {"accuracy": accuracy_score(p.label_ids, np.argmax(p.predictions, axis=1))}
 )
 
@@ -111,5 +112,9 @@ plt.title("Training Loss and Evaluation Accuracy vs. Steps")
 plt.show()
 
 # Q1: Evaluate classifier on test set
-results = trainer.evaluate()
+test_ds = Dataset.from_pandas(test_df)
+test_ds = test_ds.map(lambda x: tok(x["text"], truncation=True, padding="max_length", max_length=128), batched=True)
+test_ds.set_format("torch", columns=["input_ids", "attention_mask", "label"])
+
+results = trainer.evaluate(test_ds)
 print("Test accuracy:", results["eval_accuracy"])
