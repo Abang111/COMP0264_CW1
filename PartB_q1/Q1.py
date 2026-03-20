@@ -34,7 +34,7 @@ def make_balanced_df(path):
     ], ignore_index=True).dropna().sample(frac=1, random_state=42).reset_index(drop=True)
 
 balanced_df = make_balanced_df("yoda_train.csv")
-balanced_test_df = make_balanced_df("yoda_test.csv")
+test_df = make_balanced_df("yoda_test.csv")
 
 print(balanced_df.head())
 print(balanced_df["label"].value_counts())
