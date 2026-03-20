@@ -44,7 +44,7 @@ def correctness_reward(response: str, gold_answer: str, task_type: str) -> float
 
 # Q2: Implement format reward
 
-def format_reward(response: str) -> float:
+def format_reward(response: str, task_type: str = "yoda") -> float:
       response = response.strip()                                                                                                                                                                                      
       if not response:                                                                                                                                                                                                 
           return 0.0                                                                                                                                                                                                   
