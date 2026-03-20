@@ -100,7 +100,7 @@ task = "yoda"
 examples = [
     "For knowledge and defense, the Force a Jedi uses.",
     "A Jedi uses the Force for knowledge and defense.",
-    "apples eat I like"
+    "The turning radius or turning circle of a vehicle, the radius of the smallest circular turn (i.e. U-turn) that the vehicle is capable of making, is."
 ]
 
 print("Q2 Answer:")
