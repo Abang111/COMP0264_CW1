@@ -78,38 +78,24 @@ trainer.save_model("yoda_classifier")
 tok.save_pretrained("yoda_classifier")
 
 # Q1: Plot Training Loss vs. Steps
-
-logs = trainer.state.log_history
-steps = [x["step"] for x in logs if "loss" in x]
-losses = [x["loss"] for x in logs if "loss" in x]
-
-plt.plot(steps, losses, marker="x", markeredgecolor='black')
-plt.xlabel("Steps")
-plt.ylabel("Training Loss")
-plt.title("Training Loss vs. Steps")
-plt.grid(True, linestyle="--")
-plt.show()
-
-import matplotlib.pyplot as plt
-
 logs = trainer.state.log_history
 
-train_steps = [x["step"] for x in logs if "loss" in x and "step" in x]
-train_losses = [x["loss"] for x in logs if "loss" in x and "step" in x]
-eval_steps = [x["step"] for x in logs if "eval_accuracy" in x and "step" in x]
-eval_accs = [x["eval_accuracy"] for x in logs if "eval_accuracy" in x and "step" in x]
+train_data = {x["step"]: x["loss"] for x in logs if "loss" in x}
+eval_data = {x["step"]: x["eval_accuracy"] for x in logs if "eval_accuracy" in x}
+
+train_steps, train_losses = list(train_data.keys()), list(train_data.values())
+eval_steps, eval_accs = list(eval_data.keys()), list(eval_data.values())
 
 fig, ax1 = plt.subplots()
-ax1.plot(train_steps, train_losses, color="blue", marker="x", markerfacecolor="black", markeredgecolor="black")
+ax1.plot(train_steps, train_losses, color="blue", marker="x", markeredgecolor="black", label="Training Loss")
 ax1.set_xlabel("Steps")
 ax1.set_ylabel("Training Loss")
 ax1.grid(True, linestyle="--", alpha=0.5)
-
 ax2 = ax1.twinx()
-ax2.plot(eval_steps, eval_accs, color="red", marker="x", markerfacecolor="black", markeredgecolor="black")
+ax2.plot(eval_steps, eval_accs, color="red", marker="x", markeredgecolor="black", label="Evaluation Accuracy")
 ax2.set_ylabel("Evaluation Accuracy")
-
 plt.title("Training Loss and Evaluation Accuracy vs. Steps")
+fig.legend(loc="upper right", bbox_to_anchor=(0.85, 0.85))
 plt.show()
 
 # Q1: Evaluate classifier on test set
